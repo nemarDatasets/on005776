@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Electrical_Thermal_FingerTapping_2015",
-  "description": "A functional near-infrared spectroscopy (fNIRS) dataset of hemodynamic brain responses to electrical and thermal painful stimuli and to a finger-tapping task. It was collected to examine the specificity of cortical hemodynamic responses to pain and to support evaluation of short-separation regression for separating systemic autonomic effects from cerebral responses.",
-  "methods_description": "Functional near-infrared spectroscopy (fNIRS) was used to measure hemodynamic responses during finger-tapping tasks with thermal and electrical stimulation. Short separation regression was applied to improve statistical localization of hemodynamic responses and account for varying autonomic responses across stimulation conditions.",
+  "description": "Functional near-infrared spectroscopy (fNIRS) recordings from 11 participants during electrical pain stimulation at two intensities (VAS 3 and 7), thermal pain stimulation, finger tapping, and motor imagery. The dataset supports investigation of the specificity of hemodynamic brain responses to painful stimuli and evaluation of short-separation regression for separating systemic autonomic contributions from cortical responses.",
+  "methods_description": "fNIRS data were recorded in SNIRF format at 50 Hz during electrical and thermal pain stimulation, finger tapping, and motor imagery tasks. The dataset contains 46 recordings from 11 participants.",
   "license": "CC0",
   "dataset_type": "raw",
   "authors": {
@@ -38,10 +38,13 @@
       "term": "finger tapping"
     },
     {
-      "term": "hemodynamic response"
+      "term": "motor imagery"
     },
     {
       "term": "short separation regression"
+    },
+    {
+      "term": "hemodynamic response"
     }
   ],
   "related_identifiers": [
@@ -96,8 +99,7 @@
     ".json",
     ".md",
     ".snirf",
-    ".tsv",
-    ".yml"
+    ".tsv"
   ],
-  "source_hash": "ded36c6791b18b676e896fe68fdfcfa2af7519220f32221534eb35e3391088db"
+  "source_hash": "6a4b88af507d2937b20a706090f1f25bab435e5129ed4ed775e275401ac5649c"
 }
